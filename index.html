@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BRUNET | Soluciones Tecnológicas - Conectados, en la nueva era</title>
+    <title>BRUNETT | Soluciones Tecnológicas - Conectados, en la nueva era</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Montserrat, Inter y Caveat (manuscrita) -->
@@ -36,7 +36,6 @@
     </script>
 
     <style>
-        /* Estilos base y patrones sutiles de circuito tecnológico */
         body {
             background-color: #FDFBF7;
             color: #1E1E1E;
@@ -44,27 +43,10 @@
             overflow-x: hidden;
         }
 
-        .circuit-bg {
-            background-image: radial-gradient(#E67E22 1px, transparent 1px), radial-gradient(#E67E22 1px, #FDFBF7 1px);
-            background-size: 48px 48px;
-            background-position: 0 0, 24px 24px;
-        }
-
-        /* Corte diagonal sutil inspirado en el folleto */
         .diagonal-clip {
             clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
         }
 
-        @media (min-width: 1024px) {
-            .card-slant {
-                transform: skewX(-4deg);
-            }
-            .card-slant-inner {
-                transform: skewX(4deg);
-            }
-        }
-
-        /* Animación suave al hacer scroll */
         .reveal {
             opacity: 0;
             transform: translateY(24px);
@@ -97,37 +79,26 @@
         </svg>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- 1. ENCABEZADO / HERO LIMPIO (SIN BOTONES)                             -->
-    <!-- ===================================================================== -->
+    <!-- 1. ENCABEZADO / HERO -->
     <header class="relative z-10 overflow-hidden bg-gradient-to-br from-white via-brunet-cream to-brunet-warm border-b-4 border-brunet-orange/20">
-        <!-- Franja diagonal naranja decorativa izquierda (desktop) -->
         <div class="hidden lg:block absolute top-0 left-0 w-1/4 h-full bg-white shadow-xl" style="clip-path: polygon(0 0, 100% 0, 75% 100%, 0% 100%);"></div>
         <div class="hidden lg:block absolute top-0 left-[23.8%] w-3 h-full bg-gradient-to-b from-brunet-orange to-brunet-amber transform -skew-x-[11deg]"></div>
 
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-12 lg:py-16 relative">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
                 
-                <!-- Columna Izquierda: Logotipo BRUNET en SVG fiel al folleto -->
+                <!-- Columna Izquierda: Logotipo BRUNETT en SVG -->
                 <div class="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left reveal active">
                     <div class="w-48 sm:w-56 mb-4">
-                        <!-- SVG Logotipo BRUNET -->
-                        <svg viewBox="0 0 260 220" class="w-full h-auto drop-shadow-sm" role="img" aria-label="Logotipo BRUNET">
-                            <!-- Arcos naranjas izquierdos -->
+                        <svg viewBox="0 0 260 220" class="w-full h-auto drop-shadow-sm" role="img" aria-label="Logotipo BRUNETT">
                             <path d="M 65 28 A 82 82 0 0 0 65 162 L 77 148 A 64 64 0 0 1 77 42 Z" fill="#E67E22"/>
                             <path d="M 88 50 A 56 56 0 0 0 88 140 L 100 126 A 38 38 0 0 1 100 64 Z" fill="#E67E22"/>
                             <path d="M 110 72 A 30 30 0 0 0 110 118 L 121 105 A 14 14 0 0 1 121 85 Z" fill="#E67E22"/>
-                            
-                            <!-- Punto central negro -->
                             <circle cx="132" cy="95" r="9" fill="#1E1E1E"/>
-                            
-                            <!-- Arcos negros derechos -->
                             <path d="M 119 65 A 33 33 0 1 1 119 125 L 128 113 A 18 18 0 1 0 128 77 Z" fill="#1E1E1E"/>
                             <path d="M 103 44 A 57 57 0 1 1 103 146 L 113 133 A 41 41 0 1 0 113 57 Z" fill="#1E1E1E"/>
                             <path d="M 87 23 A 81 81 0 1 1 87 167 L 97 154 A 65 65 0 1 0 97 36 Z" fill="#1E1E1E"/>
-
-                            <!-- Texto BRUNET -->
-                            <text x="130" y="198" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="36" letter-spacing="2" fill="#1E1E1E">BRUNET</text>
+                            <text x="130" y="198" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="34" letter-spacing="1.5" fill="#1E1E1E">BRUNETT</text>
                         </svg>
                     </div>
                     <p class="font-heading font-bold text-xs sm:text-sm tracking-[0.22em] text-brunet-dark uppercase leading-relaxed">
@@ -144,7 +115,6 @@
                         <span class="block text-brunet-dark">MÁS CONECTADO</span>
                     </h1>
 
-                    <!-- Subtítulo 4 pilares -->
                     <div class="mt-6 pt-4 border-t border-brunet-orange/30">
                         <p class="font-heading font-bold text-xs sm:text-sm tracking-[0.16em] text-brunet-dark flex flex-wrap justify-center lg:justify-start items-center gap-x-3 gap-y-1">
                             <span>REDES</span>
@@ -160,26 +130,25 @@
 
                 <!-- Columna Derecha: Valores Clave + Nota Manuscrita -->
                 <div class="lg:col-span-3 flex flex-col items-center lg:items-end gap-5 reveal active" style="transition-delay: 200ms;">
-                    <!-- Tarjeta de Valores -->
                     <div class="w-full max-w-xs bg-white/95 backdrop-blur-sm rounded-2xl p-5 shadow-md border border-brunet-orange/15">
                         <ul class="space-y-3 text-left">
                             <li class="flex items-center gap-3">
                                 <span class="w-6 h-6 rounded-full border-2 border-brunet-orange text-brunet-orange flex items-center justify-center shrink-0">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                                 </span>
-                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">CONFIANZA</span>
+                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">SOLUCIONES DE CONFIANZA</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="w-6 h-6 rounded-full border-2 border-brunet-orange text-brunet-orange flex items-center justify-center shrink-0">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                                 </span>
-                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">EXPERIENCIA</span>
+                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">EXPERIENCIA COMPROBADA</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="w-6 h-6 rounded-full border-2 border-brunet-orange text-brunet-orange flex items-center justify-center shrink-0">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                                 </span>
-                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">CALIDAD</span>
+                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase">CALIDAD CERTIFICADA</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <span class="w-6 h-6 rounded-full border-2 border-brunet-orange text-brunet-orange flex items-center justify-center shrink-0">
@@ -187,10 +156,15 @@
                                 </span>
                                 <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase leading-tight">ATENCIÓN PERSONALIZADA</span>
                             </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full border-2 border-brunet-orange text-brunet-orange flex items-center justify-center shrink-0">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
+                                <span class="font-heading font-bold text-xs tracking-wider text-brunet-dark uppercase leading-tight">ACOMPAÑAMOS TUS PROYECTOS</span>
+                            </li>
                         </ul>
                     </div>
 
-                    <!-- Nota destacada manuscrita -->
                     <div class="relative transform -rotate-6 px-4 py-1">
                         <div class="w-24 h-1.5 bg-brunet-orange/70 rounded-full mb-1 mx-auto"></div>
                         <p class="font-script font-bold text-2xl sm:text-3xl text-brunet-dark text-center leading-none">
@@ -204,9 +178,7 @@
         </div>
     </header>
 
-    <!-- ===================================================================== -->
-    <!-- 2. SECCIÓN DE SERVICIOS PRINCIPALES (5 TARJETAS VISUALES)             -->
-    <!-- ===================================================================== -->
+    <!-- 2. SECCIÓN DE SERVICIOS PRINCIPALES (5 TARJETAS DESARROLLADAS) -->
     <main class="relative z-10">
         <section class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-16 lg:py-20" aria-labelledby="servicios-titulo">
             <div class="text-center max-w-2xl mx-auto mb-12 reveal">
@@ -217,10 +189,9 @@
                 <div class="w-16 h-1 bg-brunet-orange mx-auto mt-4 rounded-full"></div>
             </div>
 
-            <!-- Grid de 5 servicios -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
                 
-                <!-- Servicio 1: Redes que unen -->
+                <!-- Servicio 1 -->
                 <article class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col reveal">
                     <div class="relative h-44 overflow-hidden bg-stone-900 diagonal-clip">
                         <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80" 
@@ -231,41 +202,40 @@
                     </div>
                     <div class="p-5 pt-3 flex-1 flex flex-col">
                         <h3 class="font-heading font-extrabold text-base text-brunet-dark uppercase leading-snug">
-                            REDES QUE UNEN
+                            REDES Y CONECTIVIDAD
                         </h3>
                         <p class="mt-2.5 text-xs sm:text-sm text-brunet-gray leading-relaxed">
-                            Instalación, configuración y cableado estructurado de alto rendimiento para garantizar una conectividad estable y veloz.
+                            Enlaces inalámbricos, fibra óptica, configuración de routers y firewalls, segmentación VLAN y estabilidad continua para comercios y oficinas.
                         </p>
                     </div>
                 </article>
 
-                <!-- Servicio 2: Infraestructura que potencia -->
+                <!-- Servicio 2 -->
                 <article class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col reveal" style="transition-delay: 80ms;">
                     <div class="relative h-44 overflow-hidden bg-stone-900 diagonal-clip">
                         <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80" 
                              alt="Hardware de servidor y componentes internos de alto rendimiento" 
-                             onerror="this.src='https://placehold.co/600x400/1E1E1E/E67E22?text=Servidores+e+Infraestructura'"
+                             onerror="this.src='https://placehold.co/600x400/1E1E1E/E67E22?text=Servidores+y+Virtualizacion'"
                              class="w-full h-full object-cover opacity-90">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                     </div>
                     <div class="p-5 pt-3 flex-1 flex flex-col">
                         <h3 class="font-heading font-extrabold text-base text-brunet-dark uppercase leading-snug">
-                            INFRAESTRUCTURA QUE POTENCIA
+                            SERVIDORES Y VIRTUALIZACIÓN
                         </h3>
                         <p class="mt-2.5 text-xs sm:text-sm text-brunet-gray leading-relaxed">
-                            Servidores, virtualización, alto rendimiento y soluciones escalables adaptadas al crecimiento de tu empresa.
+                            Administración de servidores físicos y máquinas virtuales, respaldos periódicos, alta disponibilidad y auditoría de bases y sistemas.
                         </p>
                     </div>
                 </article>
 
-                <!-- Servicio 3: Sistemas de seguridad -->
+                <!-- Servicio 3 -->
                 <article class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col reveal" style="transition-delay: 160ms;">
                     <div class="relative h-44 overflow-hidden bg-stone-900 diagonal-clip">
                         <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80" 
                              alt="Cámaras de videovigilancia Full HD 1080p" 
                              onerror="this.src='https://placehold.co/600x400/1E1E1E/E67E22?text=Sistemas+de+Seguridad'"
                              class="w-full h-full object-cover opacity-90">
-                        <!-- Distintivo informativo Full HD 1080p (no botón) -->
                         <div class="absolute top-3 right-3 bg-brunet-orange text-white text-[10px] font-heading font-extrabold px-2.5 py-1 rounded-md shadow">
                             FULL HD 1080P
                         </div>
@@ -275,12 +245,12 @@
                             SISTEMAS DE SEGURIDAD
                         </h3>
                         <p class="mt-2.5 text-xs sm:text-sm text-brunet-gray leading-relaxed">
-                            Cámaras de videovigilancia, kit Full HD, monitoreo residencial y comercial continuo para tu total tranquilidad.
+                            Cámaras IP y CCTV, kit Full HD, alarmas, cercos eléctricos, control de acceso y monitoreo remoto en celular para hogares y empresas.
                         </p>
                     </div>
                 </article>
 
-                <!-- Servicio 4: Cableado estructurado -->
+                <!-- Servicio 4 -->
                 <article class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col reveal" style="transition-delay: 240ms;">
                     <div class="relative h-44 overflow-hidden bg-stone-900 diagonal-clip">
                         <img src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=600&q=80" 
@@ -294,12 +264,12 @@
                             CABLEADO ESTRUCTURADO
                         </h3>
                         <p class="mt-2.5 text-xs sm:text-sm text-brunet-gray leading-relaxed">
-                            Soluciones ordenadas, certificadas y confiables para optimizar la comunicación en tu empresa u hogar.
+                            Tendido certificado, patch panels, racks ordenados, etiquetado claro y reducción de cortes por falso contacto en tu empresa u hogar.
                         </p>
                     </div>
                 </article>
 
-                <!-- Servicio 5: Soporte técnico a tu medida -->
+                <!-- Servicio 5 -->
                 <article class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col reveal" style="transition-delay: 320ms;">
                     <div class="relative h-44 overflow-hidden bg-stone-900 diagonal-clip">
                         <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" 
@@ -310,10 +280,10 @@
                     </div>
                     <div class="p-5 pt-3 flex-1 flex flex-col">
                         <h3 class="font-heading font-extrabold text-base text-brunet-dark uppercase leading-snug">
-                            SOPORTE TÉCNICO A TU MEDIDA
+                            SOPORTE TÉCNICO
                         </h3>
                         <p class="mt-2.5 text-xs sm:text-sm text-brunet-gray leading-relaxed">
-                            Mesa de ayuda, mantenimiento preventivo y correctivo, asesoramiento y soluciones remotas y presenciales.
+                            Mesa de ayuda, mantenimiento preventivo y correctivo, diagnóstico de hardware e impresoras, y atención remota o presencial a medida.
                         </p>
                     </div>
                 </article>
@@ -321,26 +291,19 @@
             </div>
         </section>
 
-        <!-- ===================================================================== -->
-        <!-- 3. FRANJA DE ESPECIALIDADES (ÍCONOS CIRCULARES NARANJAS)              -->
-        <!-- ===================================================================== -->
+        <!-- 3. FRANJA DE ESPECIALIDADES -->
         <section class="bg-white/90 border-y border-brunet-orange/15 py-14 reveal" aria-label="Especialidades técnicas">
             <div class="max-w-6xl mx-auto px-6 sm:px-10">
                 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 text-center">
-                    
-                    <!-- Especialidad 1 -->
                     <div class="flex flex-col items-center">
                         <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brunet-orange to-brunet-amber text-white flex items-center justify-center shadow-md mb-3.5">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
                             </svg>
                         </div>
-                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide leading-snug">
-                            REDES<br>Y CONECTIVIDAD
-                        </p>
+                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide">REDES</p>
                     </div>
 
-                    <!-- Especialidad 2 -->
                     <div class="flex flex-col items-center">
                         <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brunet-orange to-brunet-amber text-white flex items-center justify-center shadow-md mb-3.5">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -351,24 +314,18 @@
                                 <path stroke-linecap="round" d="M12 7h5M12 17h5"/>
                             </svg>
                         </div>
-                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide leading-snug">
-                            SERVIDORES<br>Y VIRTUALIZACIÓN
-                        </p>
+                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide">SERVIDORES</p>
                     </div>
 
-                    <!-- Especialidad 3 -->
                     <div class="flex flex-col items-center">
                         <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brunet-orange to-brunet-amber text-white flex items-center justify-center shadow-md mb-3.5">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 13v-1a8 8 0 0116 0v1m-16 0a2 2 0 00-2 2v2a2 2 0 002 2h1v-6H4zm16 0h-1v6h1a2 2 0 002-2v-2a2 2 0 00-2-2zm-3 6a3 3 0 01-3 3h-2"/>
                             </svg>
                         </div>
-                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide leading-snug">
-                            SOPORTE TÉCNICO<br>Y MESA DE AYUDA
-                        </p>
+                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide">SOPORTE</p>
                     </div>
 
-                    <!-- Especialidad 4 -->
                     <div class="flex flex-col items-center">
                         <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brunet-orange to-brunet-amber text-white flex items-center justify-center shadow-md mb-3.5">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -376,30 +333,22 @@
                                 <circle cx="12" cy="12" r="3"/>
                             </svg>
                         </div>
-                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide leading-snug">
-                            INSTALACIÓN<br>Y CONFIGURACIÓN
-                        </p>
+                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide">INSTALACIÓN</p>
                     </div>
 
-                    <!-- Especialidad 5 -->
                     <div class="flex flex-col items-center col-span-2 sm:col-span-1">
                         <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brunet-orange to-brunet-amber text-white flex items-center justify-center shadow-md mb-3.5">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
                             </svg>
                         </div>
-                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide leading-snug">
-                            SEGURIDAD<br>Y MONITOREO
-                        </p>
+                        <p class="font-heading font-bold text-xs sm:text-sm text-brunet-dark uppercase tracking-wide">SEGURIDAD</p>
                     </div>
-
                 </div>
             </div>
         </section>
 
-        <!-- ===================================================================== -->
-        <!-- 4. METODOLOGÍA DE TRABAJO (4 ETAPAS EN LÍNEA)                         -->
-        <!-- ===================================================================== -->
+        <!-- 4. METODOLOGÍA DE TRABAJO -->
         <section class="max-w-5xl mx-auto px-6 sm:px-10 py-14 reveal" aria-labelledby="metodologia-titulo">
             <div class="text-center mb-8">
                 <span class="font-heading font-bold text-xs tracking-[0.2em] text-brunet-orange uppercase">Cómo Trabajamos</span>
@@ -410,59 +359,42 @@
 
             <div class="bg-white rounded-3xl shadow-md border border-brunet-orange/20 px-6 py-6 sm:px-10">
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
-                    
-                    <!-- Etapa 1: Instalación -->
                     <div class="flex items-center justify-center sm:justify-start gap-3.5">
                         <div class="w-10 h-10 rounded-xl bg-brunet-warm text-brunet-orange flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
-                            </svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
                         </div>
                         <span class="font-heading font-extrabold text-sm text-brunet-dark tracking-wider uppercase">INSTALACIÓN</span>
                     </div>
 
-                    <!-- Etapa 2: Configuración -->
                     <div class="flex items-center justify-center sm:justify-start gap-3.5">
                         <div class="w-10 h-10 rounded-xl bg-brunet-warm text-brunet-orange flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
-                            </svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
                         </div>
                         <span class="font-heading font-extrabold text-sm text-brunet-dark tracking-wider uppercase">CONFIGURACIÓN</span>
                     </div>
 
-                    <!-- Etapa 3: Mantenimiento -->
                     <div class="flex items-center justify-center sm:justify-start gap-3.5">
                         <div class="w-10 h-10 rounded-xl bg-brunet-warm text-brunet-orange flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
-                            </svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
                         </div>
                         <span class="font-heading font-extrabold text-sm text-brunet-dark tracking-wider uppercase">MANTENIMIENTO</span>
                     </div>
 
-                    <!-- Etapa 4: Asesoramiento -->
                     <div class="flex items-center justify-center sm:justify-start gap-3.5">
                         <div class="w-10 h-10 rounded-xl bg-brunet-warm text-brunet-orange flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-                            </svg>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
                         </div>
                         <span class="font-heading font-extrabold text-sm text-brunet-dark tracking-wider uppercase">ASESORAMIENTO</span>
                     </div>
-
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- ===================================================================== -->
-    <!-- 5. CIERRE Y CONTACTO DIRECTO (PURAMENTE INFORMATIVO, SIN BOTONES)     -->
-    <!-- ===================================================================== -->
+    <!-- 5. CIERRE Y CONTACTO DIRECTO (CON 2 BOTONES DE WHATSAPP) -->
     <footer class="relative z-10 bg-gradient-to-b from-brunet-cream to-brunet-warm border-t-2 border-brunet-orange/25 pt-14 pb-12 reveal">
         <div class="max-w-6xl mx-auto px-6 sm:px-10">
             
-            <!-- Banner de frase destacada -->
             <div class="flex justify-center mb-12">
                 <div class="bg-gradient-to-r from-brunet-orange to-brunet-amber text-white px-8 py-4 rounded-2xl shadow-lg transform -rotate-2">
                     <p class="font-script font-bold text-3xl sm:text-4xl text-center leading-tight">
@@ -471,23 +403,31 @@
                 </div>
             </div>
 
-            <!-- Bloques de Contacto Informativos (Solo texto e íconos, cero botones) -->
             <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-stone-200/80 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                 
-                <!-- Dato WhatsApp -->
-                <div class="flex items-center gap-5 justify-center md:justify-start">
+                <!-- Dato WhatsApp con 2 botones -->
+                <div class="flex items-start gap-5 justify-center md:justify-start">
                     <div class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
                         <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.182-1.359a9.927 9.927 0 004.849 1.264h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.921-7.05A9.903 9.903 0 0012.031 2zm5.821 14.281c-.245.691-1.425 1.321-1.976 1.404-.507.076-1.148.108-1.853-.116-.428-.136-.977-.317-1.681-.621-2.957-1.277-4.888-4.254-5.036-4.451-.148-.197-1.203-1.6-1.203-3.053 0-1.453.762-2.167 1.033-2.463.271-.296.591-.37.788-.37.197 0 .394.002.566.01.181.009.424-.069.664.506.246.591.837 2.044.911 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.443.517-.148.148-.302.308-.13.604.172.296.766 1.264 1.644 2.047 1.13 1.007 2.083 1.319 2.379 1.467.296.148.468.123.64-.074.172-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.567.345.073.123.073.714-.172 1.405z"/>
                         </svg>
                     </div>
                     <div>
-                        <p class="font-heading font-black text-lg sm:text-xl text-brunet-dark tracking-tight select-all">
-                            11 5002-3685 / 11 2265-5547
-                        </p>
-                        <p class="font-heading font-bold text-xs tracking-widest text-brunet-gray uppercase mt-0.5">
+                        <p class="font-heading font-bold text-xs tracking-widest text-brunet-gray uppercase">
                             ¡ESCRIBINOS POR WHATSAPP!
                         </p>
+                        <div class="mt-2.5 flex flex-wrap gap-2.5">
+                            <a href="https://wa.me/5491150023685?text=Hola%20BRUNETT%2C%20quiero%20hacer%20una%20consulta%20por%20sus%20servicios."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#25D366] hover:bg-[#1da851] text-white font-heading font-extrabold text-sm shadow-sm transition">
+                                11 5002-3685
+                            </a>
+                            <a href="https://wa.me/5491122655547?text=Hola%20BRUNETT%2C%20quiero%20hacer%20una%20consulta%20por%20sus%20servicios."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#25D366] hover:bg-[#1da851] text-white font-heading font-extrabold text-sm shadow-sm transition">
+                                11 2265-5547
+                            </a>
+                        </div>
                     </div>
                 </div>
 
@@ -500,7 +440,7 @@
                     </div>
                     <div>
                         <p class="font-heading font-black text-xl sm:text-2xl text-brunet-dark tracking-wide uppercase">
-                            BRUNET
+                            BRUNETT
                         </p>
                         <p class="font-heading font-bold text-xs tracking-widest text-brunet-gray uppercase mt-0.5">
                             BUSCANOS EN FACEBOOK
@@ -513,7 +453,7 @@
             <!-- Cierre Institucional con Logotipo -->
             <div class="mt-12 pt-8 border-t border-brunet-orange/15 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
                 <div class="flex items-center gap-4">
-                    <svg viewBox="0 0 260 200" class="w-14 h-auto" role="img" aria-label="Isotipo BRUNET">
+                    <svg viewBox="0 0 260 200" class="w-14 h-auto" role="img" aria-label="Isotipo BRUNETT">
                         <path d="M 65 28 A 82 82 0 0 0 65 162 L 77 148 A 64 64 0 0 1 77 42 Z" fill="#E67E22"/>
                         <path d="M 88 50 A 56 56 0 0 0 88 140 L 100 126 A 38 38 0 0 1 100 64 Z" fill="#E67E22"/>
                         <path d="M 110 72 A 30 30 0 0 0 110 118 L 121 105 A 14 14 0 0 1 121 85 Z" fill="#E67E22"/>
@@ -523,7 +463,7 @@
                         <path d="M 87 23 A 81 81 0 1 1 87 167 L 97 154 A 65 65 0 1 0 97 36 Z" fill="#1E1E1E"/>
                     </svg>
                     <div>
-                        <span class="block font-heading font-black text-xl tracking-wider text-brunet-dark">BRUNET</span>
+                        <span class="block font-heading font-black text-xl tracking-wider text-brunet-dark">BRUNETT</span>
                         <span class="block font-heading font-bold text-[11px] tracking-[0.18em] text-brunet-gray uppercase">
                             CONECTADOS, EN LA NUEVA ERA
                         </span>
@@ -531,14 +471,13 @@
                 </div>
 
                 <p class="text-xs text-brunet-gray">
-                    © 2026 BRUNET Soluciones Tecnológicas. Todos los derechos reservados.
+                    © 2026 BRUNETT Soluciones Tecnológicas. Todos los derechos reservados.
                 </p>
             </div>
 
         </div>
     </footer>
 
-    <!-- Script minimalista para animaciones suaves al hacer scroll -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             try {
@@ -557,7 +496,6 @@
 
                 revealElements.forEach(el => observer.observe(el));
             } catch (error) {
-                // Respaldo: asegurar visibilidad si IntersectionObserver no está disponible
                 document.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
             }
         });
